@@ -14,7 +14,7 @@ Personal Neovim configuration derived from [kickstart.nvim](https://github.com/n
 ## Key Conventions
 
 - **Leader key:** `<Space>`
-- **Colorscheme:** `gruvbox`, applied in `lua/plugins/colorschemes.lua`; `TransparentEnable` runs from `lua/plugins/ui.lua`
+- **Colorscheme:** `tokyonight`, applied in `lua/plugins/colorschemes.lua`; `TransparentEnable` runs from `lua/plugins/ui.lua`
 - **Window navigation:** `<C-h/j/k/l>`; LSP signature help is insert-mode `<C-k>`.
 - **Framework gating:** laravel.nvim loads only when cwd has `artisan`; vim-rails (`lua/plugins/rails.lua`) only when cwd has `bin/rails`.
 - **Keybinding namespaces:** `<leader>s*` = search/telescope, `<leader>l*` = Laravel, `<leader>fb*` = file browser, `<leader>r*` = test runners

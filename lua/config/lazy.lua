@@ -5,6 +5,6 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require('lazy').setup({ { import = 'plugins' } }, {
-  install = { colorscheme = { 'gruvbox' } },
+  install = { colorscheme = { 'tokyonight' } },
   rocks = { enabled = false },
 })
