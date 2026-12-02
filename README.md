@@ -47,7 +47,7 @@ lua/plugins/             one lazy.nvim spec per file, auto-imported
 ## Key points
 
 - **Leader**: `<Space>`
-- **Default colorscheme**: `tokyonight` (transparency enabled on startup)
+- **Default colorscheme**: `gruvbox` (transparency enabled on startup)
 - **LSP**: `ts_ls` (TypeScript/JS), `lua_ls` (Lua), `ruby_lsp` (Ruby/Rails), `intelephense` via laravel.nvim (PHP/Laravel) — managed by Mason
 - **Formatting**: prettier via none-ls (project-local `node_modules/.bin` binaries, falling back to global). JS/TS/JSX/TSX are excluded from format-on-save; CSS/HTML/JSON/YAML/Markdown/SCSS/GraphQL are formatted on save. Manual format: `<leader>f`
 - **Diagnostics**: PHPStan/Larastan via none-ls, with `intelephense` noise filtered on Pest tests
@@ -69,10 +69,10 @@ lua/plugins/             one lazy.nvim spec per file, auto-imported
 
 ## Colorschemes
 
-Installed: [tokyonight](https://github.com/folke/tokyonight.nvim) (default), [gruvbox](https://github.com/ellisonleao/gruvbox.nvim), [ayu](https://github.com/Shatur/neovim-ayu), [onedark](https://github.com/navarasu/onedark.nvim), [dracula](https://github.com/Mofiqul/dracula.nvim), [vscode](https://github.com/Mofiqul/vscode.nvim), [darcula](https://github.com/doums/darcula), [rose-pine](https://github.com/rose-pine/neovim), [catppuccin](https://github.com/catppuccin/nvim), [aura](https://github.com/baliestri/aura-theme).
+Installed: [gruvbox](https://github.com/ellisonleao/gruvbox.nvim) (default), [tokyonight](https://github.com/folke/tokyonight.nvim), [ayu](https://github.com/Shatur/neovim-ayu), [onedark](https://github.com/navarasu/onedark.nvim), [dracula](https://github.com/Mofiqul/dracula.nvim), [vscode](https://github.com/Mofiqul/vscode.nvim), [darcula](https://github.com/doums/darcula), [rose-pine](https://github.com/rose-pine/neovim), [catppuccin](https://github.com/catppuccin/nvim), [aura](https://github.com/baliestri/aura-theme).
 
-- Try one for the session: `:colorscheme gruvbox`, or `:Telescope colorscheme` to preview them live
-- Change the default: edit the tokyonight spec in `lua/plugins/colorschemes.lua`
+- Try one for the session: `:colorscheme tokyonight`, or `:Telescope colorscheme` to preview them live
+- Change the default: edit the gruvbox spec in `lua/plugins/colorschemes.lua`
 - Toggle transparency: `:TransparentToggle`
 
 The lualine theme pulls its colors from the active colorscheme, so the bubbles follow whatever theme is loaded.

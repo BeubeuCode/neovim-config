@@ -1,13 +1,15 @@
 return {
   {
-    'folke/tokyonight.nvim',
+    'ellisonleao/gruvbox.nvim',
     lazy = false,
     priority = 1000,
-    config = function()
-      vim.cmd.colorscheme 'tokyonight'
+    opts = { transparent_mode = true },
+    config = function(_, opts)
+      require('gruvbox').setup(opts)
+      vim.cmd.colorscheme 'gruvbox'
     end,
   },
-  { 'ellisonleao/gruvbox.nvim', lazy = true, opts = { transparent_mode = true } },
+  { 'folke/tokyonight.nvim', lazy = true },
   { 'Shatur/neovim-ayu', lazy = true },
   { 'navarasu/onedark.nvim', lazy = true },
   { 'Mofiqul/dracula.nvim', lazy = true },
